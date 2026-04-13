@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Global service icon">
+  <circle cx="32" cy="32" r="28" fill="#e5fbfb" stroke="#0d9aa5" stroke-width="2"/>
+  <ellipse cx="32" cy="32" rx="12" ry="28" fill="none" stroke="#0a5c78" stroke-width="2"/>
+  <ellipse cx="32" cy="32" rx="28" ry="12" fill="none" stroke="#0a5c78" stroke-width="2"/>
+  <path d="M4 32h56M32 4v56" stroke="#0a5c78" stroke-width="2"/>
+  <circle cx="50" cy="15" r="7" fill="#ff8b3d"/>
+</svg>

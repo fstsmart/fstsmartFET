@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Manufacturing icon">
+  <rect x="4" y="16" width="56" height="44" rx="8" fill="#ecf6ff"/>
+  <path d="M10 52h44M14 40h8v8h-8zM28 34h8v14h-8zM42 28h8v20h-8z" fill="#0d9aa5"/>
+  <path d="M12 16V8h8v8M28 16V8h8v8M44 16V8h8v8" fill="#ff8b3d"/>
+</svg>

@@ -1,0 +1,5 @@
+# app-ads.txt for fstsmart.com
+# Replace placeholder publisher IDs with production IDs before ad platform onboarding.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+appnexus.com, 0000, RESELLER
+rubiconproject.com, 0000, RESELLER, 0bfd66d529a55807

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="R&amp;D icon">
+  <circle cx="32" cy="32" r="30" fill="#e8f6ff"/>
+  <path d="M18 38l10-18 8 12 6-8 8 14" fill="none" stroke="#0d9aa5" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="18" cy="38" r="4" fill="#0a5c78"/>
+  <circle cx="28" cy="20" r="4" fill="#0a5c78"/>
+  <circle cx="36" cy="32" r="4" fill="#0a5c78"/>
+  <circle cx="42" cy="24" r="4" fill="#0a5c78"/>
+  <circle cx="50" cy="38" r="4" fill="#0a5c78"/>
+</svg>
